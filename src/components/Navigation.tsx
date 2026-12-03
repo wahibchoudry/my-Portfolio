@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
-import { Menu, X, Home, User, FolderOpen, Mail } from "lucide-react";
+import { Menu, X, Home, User, Workflow, FolderOpen, Mail } from "lucide-react";
 
 const Navigation = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -10,6 +10,7 @@ const Navigation = () => {
   const navItems = [
     { id: "hero", label: "Home", icon: Home },
     { id: "about", label: "About", icon: User },
+    { id: "automation", label: "Automation", icon: Workflow },
     { id: "projects", label: "Projects", icon: FolderOpen },
     { id: "contact", label: "Contact", icon: Mail }
   ];

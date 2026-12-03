@@ -3,10 +3,10 @@ import { Button } from "@/components/ui/button";
 import { ChevronDown, Github, Linkedin, Mail, MapPin, Phone, FileText } from "lucide-react";
 
 const ROLES = [
-  "Full-Stack Web Developer",
-  "Quality Assurance Engineer",
-  "React.js & Node.js Developer",
-  "CI/CD & Test Automation",
+  "AI Automation Engineer",
+  "n8n & GoHighLevel Workflows",
+  "Lead Capture & Follow-up Systems",
+  "Full-Stack & QA Background",
 ];
 
 const scrollTo = (id: string) => {
@@ -83,7 +83,7 @@ const Hero = () => {
           <div className="mb-6 animate-slide-up flex justify-center">
             <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass text-sm text-neon-green border border-accent/30">
               <span className="w-2 h-2 rounded-full bg-neon-green animate-pulse" />
-              Open to QA Engineer &amp; Full-Stack roles
+              Open to AI automation work — n8n &amp; GoHighLevel
             </span>
           </div>
 
@@ -109,11 +109,11 @@ const Hero = () => {
           {/* Description */}
           <div className="mb-12 animate-slide-up" style={{ animationDelay: "0.4s" }}>
             <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-              Software Engineering student blending a full-stack background in{" "}
-              <span className="text-neon-purple font-semibold">React.js</span>,{" "}
-              <span className="text-neon-green font-semibold">Node.js</span> and{" "}
-              <span className="text-neon-cyan font-semibold">Java</span> with a growing focus on
-              Quality Assurance — test planning, defect management and CI/CD automation.
+              I build <span className="text-neon-cyan font-semibold">lead capture</span>,{" "}
+              <span className="text-neon-green font-semibold">follow-up</span> and{" "}
+              <span className="text-neon-purple font-semibold">chatbot</span> workflows in n8n and
+              GoHighLevel — on top of a software engineering background in React.js, Node.js and QA
+              automation. The demos below use sample data and each one says what it doesn't do.
             </p>
           </div>
 
@@ -137,9 +137,9 @@ const Hero = () => {
 
           {/* Action Buttons */}
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-16 animate-slide-up" style={{ animationDelay: "0.8s" }}>
-            <Button variant="default" size="lg" className="neon-glow hover-lift group" onClick={() => scrollTo("projects")}>
+            <Button variant="default" size="lg" className="neon-glow hover-lift group" onClick={() => scrollTo("automation")}>
               <FileText className="w-5 h-5 mr-2 group-hover:rotate-12 transition-transform" />
-              View Projects
+              See Automation Demos
             </Button>
             <Button
               variant="outline"
