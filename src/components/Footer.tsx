@@ -17,7 +17,7 @@ const Footer = () => {
     },
     {
       icon: Mail,
-      href: "mailto:wahibchoudry78@gmail.com",
+      href: "mailto:wahibali861@gmail.com",
       label: "Email"
     }
   ];

@@ -128,9 +128,9 @@ const Hero = () => {
                 <Phone className="w-4 h-4 text-neon-purple" />
                 <span>+92 316 0186989</span>
               </a>
-              <a href="mailto:wahibchoudry78@gmail.com" className="flex items-center gap-2 glass rounded-full px-4 py-2 neon-glow-green hover-lift">
+              <a href="mailto:wahibali861@gmail.com" className="flex items-center gap-2 glass rounded-full px-4 py-2 neon-glow-green hover-lift">
                 <Mail className="w-4 h-4 text-neon-green" />
-                <span>wahibchoudry78@gmail.com</span>
+                <span>wahibali861@gmail.com</span>
               </a>
             </div>
           </div>

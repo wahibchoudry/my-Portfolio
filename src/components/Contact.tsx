@@ -9,8 +9,8 @@ const Contact = () => {
     {
       icon: Mail,
       label: "Email",
-      value: "wahibchoudry78@gmail.com",
-      href: "mailto:wahibchoudry78@gmail.com",
+      value: "wahibali861@gmail.com",
+      href: "mailto:wahibali861@gmail.com",
       color: "neon-cyan"
     },
     {
